@@ -2,7 +2,7 @@
 
 CSSTA is a way to co-locate your CSS with your React components, and lets you define components using isolated units of style.
 
-It is available both for [React for web 🌍](./web.md) and [React Native 📱](./native.md). For web, it generates **real CSS files** with **<1kb JS overhead**.
+It is available both for [React for web 🌍](./Web) and [React Native 📱](./Native). For web, it generates **real CSS files** with **<1kb JS overhead**.
 
 There’s also a tonne of stuff for React Native, including CSS transitions and CSS custom properties.
 
@@ -148,7 +148,7 @@ const Example = (
 );
 ```
 
-There's a few extra examples in [theming](./theming.md).
+There's a few extra examples in [theming](./Theming).
 
 ## 🖌 Overriding Styles
 
